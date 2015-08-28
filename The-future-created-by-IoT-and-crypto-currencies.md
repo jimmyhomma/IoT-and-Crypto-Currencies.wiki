@@ -1,5 +1,3 @@
-The future created by IoT and crypto currencies
-
 written by Kenichi Kurimoto
 translated by Yoshimitsu Jimmy Homma
 
